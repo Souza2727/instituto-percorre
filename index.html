@@ -80,65 +80,27 @@
 
 
     <!-- TOASTS -->
-<div class="toast-container position-fixed top-0 end-0 p-3">
+    <div class="toast-container position-fixed top-0 end-0 p-3">
 
-    <!-- ERRO -->
-    <div id="toastErro" class="toast text-bg-danger border-0">
-
-        <div class="d-flex">
-
-            <div class="toast-body" id="mensagemErro">
-                Erro
+        <!-- ERRO -->
+        <div id="toastErro" class="toast text-bg-danger border-0">
+            <div class="d-flex">
+                <div class="toast-body" id="mensagemErro">Erro</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto"
+                    data-bs-dismiss="toast"></button>
             </div>
-
-            <button
-                type="button"
-                class="btn-close btn-close-white me-2 m-auto"
-                data-bs-dismiss="toast">
-            </button>
-
         </div>
 
-    </div>
-
-    <!-- SUCESSO -->
-    <div id="toastSucesso" class="toast text-bg-success border-0">
-
-        <div class="d-flex">
-
-            <div class="toast-body">
-                Inscrição realizada com sucesso!
+        <!-- SUCESSO -->
+        <div id="toastSucesso" class="toast text-bg-success border-0">
+            <div class="d-flex">
+                <div class="toast-body">Inscrição realizada com sucesso!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto"
+                    data-bs-dismiss="toast"></button>
             </div>
-
-            <button
-                type="button"
-                class="btn-close btn-close-white me-2 m-auto"
-                data-bs-dismiss="toast">
-            </button>
-
         </div>
 
     </div>
-
-</div>
-
-</div>
-
-    <div class="d-flex">
-
-        <div class="toast-body" id="mensagemErro">
-            Erro
-        </div>
-
-        <button
-            type="button"
-            class="btn-close btn-close-white me-2 m-auto"
-            data-bs-dismiss="toast">
-        </button>
-
-    </div>
-
-</div>
 
 
     <!-- CONTEÚDO -->
@@ -269,7 +231,6 @@
                             required
                         >
 
-
                             <option value="">
                                 Selecione
                             </option>
@@ -342,20 +303,20 @@
 
 
                     <!-- CEP -->
-                        <div class="col-md-6 mb-3">
+                    <div class="col-md-6 mb-3">
 
-                            <label class="form-label">
-                                CEP
-                            </label>
+                        <label class="form-label">
+                            CEP
+                        </label>
 
-                            <input
-                                type="text"
-                                class="form-control"
-                                id="cep"
-                                required
-                            >
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="cep"
+                            required
+                        >
 
-                        </div>
+                    </div>
 
 
                     <!-- ENDEREÇO -->
@@ -561,9 +522,7 @@
 
                 <!-- BOTÃO -->
                 <button class="btn btn-dark w-100">
-
                     Enviar Inscrição
-
                 </button>
 
             </form>
@@ -574,10 +533,9 @@
 
     <!-- PDF -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-    
+
     <!-- SCRIPT JS -->
     <script src="script.js"></script>
-
 
     <!-- BOOTSTRAP JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
